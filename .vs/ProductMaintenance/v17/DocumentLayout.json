@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\lucar\\desktop\\class stuff\\year2\\c#\\exstarts\\ch20\\productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\lucar\\desktop\\class stuff\\year2\\c#\\exstarts\\ch20\\productmaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\productmaintenance\\frmaddmodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC885949-31AB-4493-ADE3-15E07B2E1EF0}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\frmaddmodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmAddModify.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmAddModify.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\frmAddModify.cs",
+              "ToolTip": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmAddModify.cs [Design]",
+              "RelativeToolTip": "ProductMaintenance\\frmAddModify.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T20:37:44.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmProductMaintenance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ToolTip": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmProductMaintenance.cs [Design]",
+              "RelativeToolTip": "ProductMaintenance\\frmProductMaintenance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T20:30:30.853Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProductMaintenance.cs",
+              "DocumentMoniker": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ToolTip": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeToolTip": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T20:30:33.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MMABooksDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ToolTip": "C:\\Users\\lucar\\Desktop\\Class Stuff\\year2\\C#\\ExStarts\\ch20\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeToolTip": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:40:47.899Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
